@@ -1,6 +1,5 @@
 //consecutive sum splits
 #include <stdio.h>
-
 int main()
 {
     int n, start, sum, i, count = 0;
