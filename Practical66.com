@@ -1,0 +1,28 @@
+//descending ascending palindromic number triangle
+#include <stdio.h>
+
+int main()
+{
+    int n, i, j;
+
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++)
+    {
+        // Print numbers in descending order
+        for (j = i; j >= 1; j--)
+        {
+            printf("%d", j);
+        }
+
+        // Print numbers in ascending order
+        for (j = 2; j <= i; j++)
+        {
+            printf("%d", j);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
